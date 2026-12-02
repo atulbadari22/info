@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atul R. | Driver 22 — Motorsport Profile</title>
+<meta name="description" content="Fictional motorsport driver profile for Atul R., independent Indian OK Senior karting driver, number 22.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090a0d;color:#f5f5f5;font-family:Arial,sans-serif}
+header{padding:22px 8%;border-bottom:1px solid #292929;letter-spacing:3px;font-weight:bold}
+header span,.red{color:#ed3038}
+.hero{padding:100px 8%;background:linear-gradient(110deg,#171719,#380f14)}
+.hero small{color:#ed3038;letter-spacing:4px;font-weight:bold}
+h1{font-size:clamp(65px,12vw,120px);line-height:.9;margin:25px 0}
+.number{font-size:45px;color:#ed3038;font-weight:900}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
+.tags span{border:1px solid #777;padding:8px 13px;font-size:11px}
+main{max-width:1050px;margin:auto;padding:55px 25px}
+h2{font-size:27px;border-left:4px solid #ed3038;padding-left:15px}
+p{color:#b8b8bd;line-height:1.8}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:30px 0}
+.stat{background:#15161b;padding:22px;border:1px solid #292a30}
+.stat strong{font-size:27px;display:block}
+.stat small{color:#999}
+table{width:100%;border-collapse:collapse;margin-top:20px}
+td{padding:14px;border-bottom:1px solid #292a30}
+td:first-child{color:#999}
+.notice{background:#211316;border:1px solid #642a30;padding:17px;color:#e9c5c7;font-size:12px;line-height:1.7}
+footer{padding:30px;text-align:center;border-top:1px solid #292929;color:#888;font-size:11px}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}.hero{padding:75px 7%}}
+</style>
+</head>
+<body>
+<header>AR<span>22</span> / MOTORSPORT</header>
+
+<div class="hero">
+<small>FICTIONAL DRIVER PROFILE</small>
+<h1>ATUL<br><span class="red">R.</span></h1>
+<div class="number">#22</div>
+<p>INDIAN DRIVER · UNITED STATES</p>
+<div class="tags">
+<span>OK SENIOR</span>
+<span>AGE 17</span>
+<span>INDEPENDENT</span>
+</div>
+</div>
+
+<main>
+<h2>DRIVER PROFILE</h2>
+<p>Atul R. is a fictional 17-year-old Indian karting driver based in the United States. His fictional motorsport profile focuses on the OK Senior category, with an independent driver identity and racing number 22.</p>
+
+<table>
+<tr><td>Driver</td><td>Atul R.</td></tr>
+<tr><td>Nationality</td><td>Indian</td></tr>
+<tr><td>Based in</td><td>United States</td></tr>
+<tr><td>Age</td><td>17</td></tr>
+<tr><td>Category</td><td>OK Senior</td></tr>
+<tr><td>Driver number</td><td>22</td></tr>
+<tr><td>Affiliation</td><td>Independent</td></tr>
+</table>
+
+<h2>CAREER STATISTICS</h2>
+<div class="stats">
+<div class="stat"><strong>—</strong><small>Starts</small></div>
+<div class="stat"><strong>—</strong><small>Wins</small></div>
+<div class="stat"><strong>—</strong><small>Podiums</small></div>
+<div class="stat"><strong>—</strong><small>Pole positions</small></div>
+</div>
+<p>Race statistics are not yet established. No real championship participation is claimed.</p>
+
+<h2>CAREER</h2>
+<p><b>2026 — Profile launch</b><br>Independent fictional OK Senior driver identity established.</p>
+
+<h2>ABOUT</h2>
+<div class="notice">
+This is a fictional motorsport profile created for personal and creative purposes. It is not an official FIA registration, championship entry, or verified racing record. It is not affiliated with any real racing organisation.
+</div>
+</main>
+
+<footer>ATUL R. · DRIVER 22 · FICTIONAL MOTORSPORT PROFILE</footer>
+</body>
+</html>
